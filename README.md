@@ -1,126 +1,238 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,20,24&height=220&section=header&text=LÊ%20THIỆN%20TRÍ&fontSize=42&fontAlignY=36&desc=⚔️%20LEVEL%2020+%20INDIE%20GAME%20DEV%20%26%20FULL-STACK%20CRAFTER%20🎮&descAlignY=58&descAlign=50" width="100%"/>
+<!-- HERO BANNER (CUSTOM ANIMATED PIXEL STUDIO SVG) -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Lê Thiện Trí (@Tpg590) — Indie Game Developer, Pixel Art Toolmaker & Full-Stack Engineer" />
 
-<!-- TYPING SVG RETRO ARCADE -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3200&pause=1000&color=39FF14&center=true&vCenter=true&width=750&lines=%3E+INSERT+COIN+TO+START+GAME...;%3E+CLASS%3A+CODE+WIZARD+%7C+GAME+ARCHITECT;%3E+SPECIALTY%3A+WEB+GAMES+%2B+FULL-STACK+DEV;%3E+CURRENT+MANA%3A+100%25+%7C+READY+FOR+BOSS+RAID!;%3E+IT'S+DANGEROUS+TO+GO+ALONE%2C+TAKE+MY+REPO!" alt="8-bit Typing Retro Text" />
+<!-- ANIMATED TYPING TAGLINE -->
+<a href="https://github.com/Tpg590">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1100&color=38BDAE&center=true&vCenter=true&width=780&height=38&lines=Indie+Game+Developer+%E2%80%A2+Pixel+Art+Toolmaker+%E2%80%A2+Full-Stack+Engineer;Building+Unity+%26+WebRTC+Games%2C+Lua+Aseprite+Pipelines+%26+.NET+8+Systems;Turning+Creative+Gameplay+Mechanics+Into+Playable+Experiences" alt="Typing Tagline" />
 </a>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="550" alt="Retro Pixel Room GIF" />
-</p>
-
-</div>
-
----
-
-### 🕹️ [CHARACTER SHEET & STATUS HUD]
-
-```text
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                             PLAYER STATUS CARD                               ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  👾 NAME        : Lê Thiện Trí (@Tpg590)                                     ║
-║  🧙 CLASS       : Full-Stack Wizard / Indie Game Crafter                     ║
-║  📍 SPAWN POINT : Can Tho City, Vietnam 🇻🇳                                   ║
-║  ⭐ LEVEL       : 20+ [EXP: 94%]                                             ║
-║  🛡️ GUILD       : Solo Raider / Open-Source Explorer                         ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  ❤️ HP   [████████████████████] 100/100 (Fueled by Coffee & Passion)          ║
-║  💙 MP   [████████████████░░░░]  85/100 (Creative Logic & Problem Solving)   ║
-║  ⚡ STA  [███████████████████░]  95/100 (Late Night Bug Hunting)              ║
-╚══════════════════════════════════════════════════════════════════════════════╝
-```
-
----
-
-### ⚔️ [SKILL TREE & INVENTORY]
-
-#### 🗡️ Primary Weapons (Languages)
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-#### 🛡️ Magic Spells & Frameworks (Game & Web Tech)
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canvas_API-00599C?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-</p>
-
-#### 🎒 Legendary Artifacts (Dev Tools & Equipment)
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
-
----
-
-### 📜 [QUEST LOG & CAMPAIGN PROGRESSION]
-
-- [x] **[LVL 01] 🏕️ Tutorial Island:** Grasp algorithm foundations, data structures, and computer science basics.
-- [x] **[LVL 10] ⚔️ The Dungeon Crawler:** Build and deploy interactive web applications & full-stack architectures.
-- [x] **[LVL 15] 🔮 Spellcraft Mastery:** Deep dive into JavaScript, TypeScript, Lua gameplay loops & systems.
-- [ ] **[LVL 20] 🐉 Boss Raid:** Architect real-time multiplayer systems & complete high-octane indie games *(In Progress... ⚔️)*
-- [ ] **[LVL 99] 👑 Legendary Creator:** Ship a flagship game to world gamers & master the tech multiverse.
-
----
-
-### 📊 [ARCADE BATTLE STATS]
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=Tpg590&show_icons=true&bg_color=0d1117&title_color=39ff14&text_color=e6edf3&icon_color=00e5ff&border_color=30363d&border_radius=8" width="49%" alt="Tpg590 GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tpg590&layout=compact&bg_color=0d1117&title_color=39ff14&text_color=e6edf3&border_color=30363d&border_radius=8" width="49%" alt="Top Languages" />
-
-  <br/>
-
-  <img src="https://streak-stats.demolab.com/?user=Tpg590&theme=tokyonight&background=0D1117&border=30363D&stroke=39FF14&ring=00E5FF&fire=FF0055&currStreakLabel=00E5FF&border_radius=8" width="98.5%" alt="GitHub Streak Stats" />
-
-</div>
-
----
-
-### 💾 [SAVE POINT & TAVERN (CONNECT)]
-
-<div align="center">
-
-  <p><i>Looking for an ally for your next game project or guild raid? Feel free to summon me!</i></p>
-
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://komarev.com/ghpvc/?username=Tpg590&style=flat-square&color=38bdae&label=PROFILE+VIEWS&labelColor=1a1b27" alt="Profile Views" />
+  &nbsp;
+  <a href="https://color-minigame.vercel.app">
+    <img src="https://img.shields.io/badge/PLAY-COLOR_SPILL_LIVE-70a5fd?style=flat-square&labelColor=1a1b27&logo=vercel&logoColor=white" alt="Play Color Spill Live" />
   </a>
   &nbsp;
   <a href="mailto:trilt.ce191249@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/CONTACT-EMAIL_ME-bf91f3?style=flat-square&labelColor=1a1b27&logo=gmail&logoColor=white" alt="Email Lê Thiện Trí" />
   </a>
-  &nbsp;
-  <a href="https://github.com/Tpg590">
-    <img src="https://img.shields.io/badge/GitHub_Guild-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+</p>
 
-  <br/><br/>
+</div>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,20,24&height=100&section=footer" width="100%"/>
+<!-- PLAYER HUD & ACTIVE QUEST TERMINAL -->
+<div align="center">
+  <img src="./assets/player-card.svg" width="100%" alt="Player Character Sheet and Active Quest Terminal" />
+</div>
 
-  <p>
-    <code>🎮 "It's dangerous to go alone! Take this repository." 🗡️</code><br>
-    <sub>Press <b>[★ Star]</b> on my repos to grant +10 Luck!</sub>
-  </p>
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### ⚔️ Featured Quests & Shipped Worlds
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎲 <a href="https://github.com/Tpg590/color-minigame">Color Spill — Strategy Board Game</a></h3>
+      <p>
+        Turn-based territory-capture board game featuring <b>FloodFill area capture</b>, a <b>22-card tactical event engine</b>, Offline AI, and <b>P2P WebRTC</b> room multiplayer — available on both Web and Desktop.
+      </p>
+      <p>
+        <code>JavaScript</code> <code>WebRTC</code> <code>HTML5 Canvas</code> <code>Game Design</code>
+      </p>
+      <p>
+        <a href="https://color-minigame.vercel.app">
+          <img src="https://img.shields.io/badge/Play_Live-38bdae?style=flat-square&logo=vercel&logoColor=1a1b27" alt="Play Live" />
+        </a>
+        <a href="https://github.com/Tpg590/ColorSpill-Releases/releases">
+          <img src="https://img.shields.io/badge/Desktop_v1.1.1-70a5fd?style=flat-square&logo=github&logoColor=1a1b27" alt="Desktop Release" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/Tpg590/Skill_Draw_Using_Aseprite">AI Pixel Art &amp; Aseprite Pipeline</a></h3>
+      <p>
+        A pixel-perfect <b>Top-Down 3/4 Pixel Art</b> automation ecosystem powered by <b>Lua &amp; Aseprite CLI</b>. Enforces 9 art/physics rules and 9 animation skills via deterministic character matrices to generate engine-ready sprites.
+      </p>
+      <p>
+        <code>Lua</code> <code>Aseprite CLI</code> <code>Pixel Art Rules</code> <code>AI Tooling</code>
+      </p>
+      <p>
+        <a href="https://github.com/Tpg590/Skill_Draw_Using_Aseprite">
+          <img src="https://img.shields.io/badge/Explore_Framework-bf91f3?style=flat-square&logo=aseprite&logoColor=1a1b27" alt="Explore Framework" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ <a href="https://github.com/Tpg590/LowLand-Coffee">LowLand Coffee — Microservices</a></h3>
+      <p>
+        Full-stack e-commerce platform for a coffee chain built on <b>.NET 8 Microservices</b> with <b>YARP API Gateway</b>, ASP.NET Core Razor Pages, real-time <b>SignalR</b> updates, Database-per-Service <b>SQL Server</b>, and Docker Compose.
+      </p>
+      <p>
+        <code>C#</code> <code>.NET 8</code> <code>SignalR</code> <code>SQL Server</code> <code>Docker</code>
+      </p>
+      <p>
+        <a href="https://github.com/Tpg590/LowLand-Coffee">
+          <img src="https://img.shields.io/badge/View_Architecture-70a5fd?style=flat-square&logo=dotnet&logoColor=1a1b27" alt="View Architecture" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📕 <a href="https://github.com/Tpg590/mln-flash-card">MLN111 — 3D Flashcard &amp; Quiz App</a></h3>
+      <p>
+        Interactive study platform packed with <b>404 curated Q&amp;As</b>, smooth <b>3D card-flip animations</b>, Vietnamese Text-to-Speech, synthesized <b>Web Audio API</b> SFX, instant keyword lookup, and combo-streak quiz mode.
+      </p>
+      <p>
+        <code>JavaScript</code> <code>CSS 3D</code> <code>Web Audio API</code> <code>Python</code>
+      </p>
+      <p>
+        <a href="https://github.com/Tpg590/mln-flash-card">
+          <img src="https://img.shields.io/badge/View_Source-e0af68?style=flat-square&logo=github&logoColor=1a1b27" alt="View Source" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>🕹️ More Side Quests &amp; Experiments</b> <i>(click to expand)</i></summary>
+  <br/>
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Project</th>
+        <th align="left">Description</th>
+        <th align="left">Stack</th>
+        <th align="center">Link</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>⚡ PokéSurvivor VN</b></td>
+        <td>Community fork &amp; VN-optimized deployment of PokéSurvivor (original by JPTER78) — Canvas 2D bullet-heaven roguelite with 966 Pokémon &amp; Firebase Co-op.</td>
+        <td><code>JS</code> <code>Canvas 2D</code> <code>Firebase</code></td>
+        <td align="center"><a href="https://pokemonsuvivorvn.vercel.app">Play</a> · <a href="https://github.com/Tpg590/Pokemon">Repo</a></td>
+      </tr>
+      <tr>
+        <td><b>🤖 Cổ Tiên Lộ Vision Auto</b></td>
+        <td>Cross-platform game automation: multi-scale OpenCV Windows desktop GUI + zero-install mobile browser Bookmarklet widget.</td>
+        <td><code>Python</code> <code>OpenCV</code> <code>JS</code></td>
+        <td align="center"><a href="https://github.com/Tpg590/terraria-web">Repo</a></td>
+      </tr>
+      <tr>
+        <td><b>🧊 Unity 3D Lab</b></td>
+        <td>3D gameplay mechanics, lighting &amp; C# scripting prototypes built in Unity Engine.</td>
+        <td><code>C#</code> <code>Unity</code></td>
+        <td align="center"><a href="https://github.com/Tpg590/3D_Test_Test">Repo</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### 🛠️ Tech Arsenal & Equipment
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,unity,lua,js,ts,py,html,css,react,nodejs&theme=dark&perline=11" alt="Core Languages, Game & Web Stack" />
+</a>
+
+<br/>
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=express,tailwind,vite,docker,firebase,vercel,git,github,vscode,figma,postman&theme=dark&perline=11" alt="Frameworks, Cloud & DevOps Tools" />
+</a>
+
+<br/><br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Aseprite-1a1b27?style=flat-square&logo=aseprite&logoColor=bf91f3" alt="Aseprite" />
+  <img src="https://img.shields.io/badge/WebRTC-1a1b27?style=flat-square&logo=webrtc&logoColor=38bdae" alt="WebRTC" />
+  <img src="https://img.shields.io/badge/HTML5_Canvas-1a1b27?style=flat-square&logo=html5&logoColor=f7768e" alt="HTML5 Canvas" />
+  <img src="https://img.shields.io/badge/SignalR_%26_YARP-1a1b27?style=flat-square&logo=dotnet&logoColor=70a5fd" alt="SignalR and YARP" />
+  <img src="https://img.shields.io/badge/SQL_Server-1a1b27?style=flat-square&color=1a1b27&labelColor=1a1b27&logo=sqlite&logoColor=e0af68" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/OpenCV-1a1b27?style=flat-square&logo=opencv&logoColor=9ece6a" alt="OpenCV" />
+</p>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### 📜 Campaign Log
+
+- [x] **LVL 01 · Foundations:** Mastered algorithms, data structures, OOP, and clean system design.
+- [x] **LVL 10 · Full-Stack Forge:** Architected web apps & containerized `.NET 8` microservices with Docker & SignalR.
+- [x] **LVL 15 · Pixel & Gameplay Craft:** Shipped **Color Spill** (Desktop + WebRTC) and built the **Lua Aseprite AI** pixel-art framework.
+- [ ] **LVL 20 · Multiplayer Boss Raid:** Scaling real-time multiplayer architectures & polishing Unity / Web indie titles *(In Progress...)*
+- [ ] **LVL 99 · Flagship Studio Release:** Ship a signature indie game loved by players worldwide.
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### 📊 Live GitHub Telemetry
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tpg590&theme=tokyonight" width="98%" alt="Tpg590 Contribution Overview" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tpg590&theme=tokyonight" width="48.5%" alt="Tpg590 GitHub Stats" />
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tpg590&theme=tokyonight&utcOffset=7" width="48.5%" alt="Tpg590 Coding Rhythm UTC+7" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Tpg590&background=1a1b27&border=2a2f4a&stroke=2a2f4a&ring=70a5fd&fire=bf91f3&currStreakNum=ffffff&sideNums=70a5fd&currStreakLabel=38bdae&sideLabels=bf91f3&dates=9aa5ce&border_radius=10&card_width=860&card_height=175" width="98%" alt="Tpg590 GitHub Streak" />
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### 💾 Save Point & Connect
+
+<div align="center">
+
+<p><i>Looking for an ally on an indie game, creative dev tool, or full-stack build? Let's team up!</i></p>
+
+<a href="mailto:trilt.ce191249@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-trilt.ce191249%40gmail.com-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e&labelColor=24283b" alt="Email Lê Thiện Trí" />
+</a>
+&nbsp;
+<a href="https://color-minigame.vercel.app">
+  <img src="https://img.shields.io/badge/Play-Color_Spill-1a1b27?style=for-the-badge&logo=vercel&logoColor=38bdae&labelColor=24283b" alt="Play Color Spill" />
+</a>
+&nbsp;
+<a href="https://github.com/Tpg590?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-All_Repositories-1a1b27?style=for-the-badge&logo=github&logoColor=70a5fd&labelColor=24283b" alt="All Repositories" />
+</a>
+
+<br/><br/>
+
+<img src="./assets/footer-banner.svg" width="100%" alt="Craft worlds worth playing. Write code worth reading." />
 
 </div>

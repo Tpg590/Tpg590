@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d101b"/>
+      <stop offset="52%" stop-color="#14182b"/>
+      <stop offset="100%" stop-color="#1a1b27"/>
+    </linearGradient>
+
+    <linearGradient id="topAccent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdae"/>
+      <stop offset="50%" stop-color="#70a5fd"/>
+      <stop offset="100%" stop-color="#bf91f3"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bf91f3"/>
+    </linearGradient>
+
+    <linearGradient id="xpGrad" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdae"/>
+      <stop offset="50%" stop-color="#70a5fd"/>
+      <stop offset="100%" stop-color="#bf91f3"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 60) rotate(25) scale(290 170)">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 155) rotate(-15) scale(250 185)">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 265) scale(220 90)">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="pixelGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#70a5fd" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="288" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes twinkleA {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.2; }
+    }
+    @keyframes twinkleB {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes floatAlt {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes tileGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+    @keyframes shimmerBar {
+      0% { transform: translateX(-120px); }
+      100% { transform: translateX(480px); }
+    }
+
+    .dot-pulse { animation: pulseDot 2s ease-in-out infinite; }
+    .star-a { animation: twinkleA 3.2s ease-in-out infinite; }
+    .star-b { animation: twinkleB 2.7s ease-in-out infinite; }
+    .float-board { animation: floatSlow 4.8s ease-in-out infinite; }
+    .float-sword { animation: floatAlt 3.6s ease-in-out infinite; }
+    .tile-pulse { animation: tileGlow 2.4s ease-in-out infinite; }
+    .xp-shimmer { animation: shimmerBar 3.5s linear infinite; }
+  </style>
+
+  <!-- Main Card Container -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="290" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="900" height="290" fill="url(#pixelGrid)"/>
+    <rect x="0" y="0" width="900" height="290" fill="url(#glowCyan)"/>
+    <rect x="0" y="0" width="900" height="290" fill="url(#glowViolet)"/>
+    <rect x="0" y="0" width="900" height="290" fill="url(#glowBlue)"/>
+
+    <!-- Top glowing ribbon -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#topAccent)"/>
+
+    <!-- Subtle 8-bit Skyline Silhouette at bottom -->
+    <g shape-rendering="crispEdges" fill="#0b0e17" opacity="0.65">
+      <rect x="0" y="268" width="900" height="22"/>
+      <rect x="24" y="256" width="36" height="12"/>
+      <rect x="78" y="248" width="24" height="20"/>
+      <rect x="116" y="260" width="48" height="8"/>
+      <rect x="210" y="252" width="32" height="16"/>
+      <rect x="310" y="260" width="60" height="8"/>
+      <rect x="440" y="254" width="28" height="14"/>
+      <rect x="520" y="244" width="36" height="24"/>
+      <rect x="568" y="258" width="44" height="10"/>
+      <rect x="650" y="250" width="26" height="18"/>
+      <rect x="730" y="258" width="54" height="10"/>
+      <rect x="820" y="248" width="34" height="20"/>
+    </g>
+
+    <!-- Twinkling Pixel Stars -->
+    <g shape-rendering="crispEdges">
+      <rect class="star-a" x="488" y="34" width="4" height="4" fill="#38bdae"/>
+      <rect class="star-b" x="536" y="64" width="3" height="3" fill="#70a5fd"/>
+      <rect class="star-a" x="604" y="28" width="4" height="4" fill="#bf91f3"/>
+      <rect class="star-b" x="852" y="42" width="4" height="4" fill="#e0af68"/>
+      <rect class="star-a" x="870" y="102" width="3" height="3" fill="#38bdae"/>
+      <rect class="star-b" x="582" y="218" width="4" height="4" fill="#f7768e"/>
+      <rect class="star-a" x="848" y="232" width="4" height="4" fill="#70a5fd"/>
+      <rect class="star-b" x="454" y="106" width="3" height="3" fill="#e0af68"/>
+      <!-- Plus-shaped pixel star -->
+      <g class="star-a" fill="#70a5fd">
+        <rect x="562" y="40" width="3" height="9"/>
+        <rect x="559" y="43" width="9" height="3"/>
+      </g>
+      <g class="star-b" fill="#bf91f3">
+        <rect x="860" y="176" width="3" height="9"/>
+        <rect x="857" y="179" width="9" height="3"/>
+      </g>
+    </g>
+
+    <!-- LEFT SECTION: IDENTITY & ROLE -->
+    <!-- Status Pill -->
+    <g transform="translate(46, 36)">
+      <rect x="0" y="0" width="346" height="28" rx="14" fill="#182034" stroke="#2d3859" stroke-width="1"/>
+      <circle class="dot-pulse" cx="16" cy="14" r="4.5" fill="#38bdae"/>
+      <text x="29" y="18" class="mono" font-size="11.5" font-weight="600" fill="#a9b1d6" letter-spacing="0.8">ONLINE · CAN THO, VN · READY TO BUILD</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="46" y="122" class="sans" font-size="44" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.5">LÊ THIỆN TRÍ</text>
+
+    <!-- Handle Tag next to name -->
+    <g transform="translate(362, 92)">
+      <rect x="0" y="0" width="94" height="30" rx="8" fill="#1c243b" stroke="#38bdae" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="47" y="20" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#38bdae">@Tpg590</text>
+    </g>
+
+    <!-- Role Subtitle -->
+    <text x="46" y="156" class="sans" font-size="16.5" font-weight="500" fill="#c0caf5">
+      Indie Game Developer  <tspan fill="#38bdae">·</tspan>  Pixel Art Toolmaker  <tspan fill="#bf91f3">·</tspan>  Full-Stack Engineer
+    </text>
+
+    <!-- Domain Pills -->
+    <g transform="translate(46, 178)">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="160" height="30" rx="8" fill="#162133" stroke="#38bdae" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="12" y="11" width="8" height="8" rx="2" fill="#38bdae"/>
+      <text x="28" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#d9f9f3">Unity &amp; Web Games</text>
+
+      <!-- Pill 2 -->
+      <rect x="172" y="0" width="146" height="30" rx="8" fill="#1f1936" stroke="#bf91f3" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="184" y="11" width="8" height="8" rx="2" fill="#bf91f3"/>
+      <text x="200" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#ede9fe">Aseprite Lua AI</text>
+
+      <!-- Pill 3 -->
+      <rect x="330" y="0" width="146" height="30" rx="8" fill="#162038" stroke="#70a5fd" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="342" y="11" width="8" height="8" rx="2" fill="#70a5fd"/>
+      <text x="358" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#dbeafe">.NET 8 &amp; Docker</text>
+    </g>
+
+    <!-- RPG XP Bar -->
+    <g transform="translate(46, 232)">
+      <text x="0" y="0" class="mono" font-size="11" font-weight="600" fill="#9aa5ce" letter-spacing="0.6">CREATOR EXP</text>
+      <text x="476" y="0" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#38bdae">LVL 20+  [ 94% ]</text>
+      <rect x="0" y="9" width="476" height="10" rx="5" fill="#111524" stroke="#2a2f4a" stroke-width="1"/>
+      <clipPath id="xpClip">
+        <rect x="1" y="10" width="447" height="8" rx="4"/>
+      </clipPath>
+      <g clip-path="url(#xpClip)">
+        <rect x="1" y="10" width="447" height="8" fill="url(#xpGrad)"/>
+        <rect class="xp-shimmer" x="0" y="10" width="90" height="8" fill="#ffffff" opacity="0.28"/>
+      </g>
+    </g>
+
+    <!-- RIGHT SECTION: CUSTOM PIXEL ART STUDIO SHOWCASE ("COLOR SPILL" BOARD + PIXEL SWORD) -->
+    <g transform="translate(622, 46)">
+      <g class="float-board">
+        <!-- Arcade Monitor Frame -->
+        <rect x="0" y="0" width="228" height="196" rx="14" fill="#121626" stroke="#31395c" stroke-width="1.6"/>
+        <!-- Monitor Top Bar -->
+        <rect x="0" y="0" width="228" height="28" rx="14" fill="#1b2138"/>
+        <rect x="0" y="14" width="228" height="14" fill="#1b2138"/>
+        <circle cx="16" cy="14" r="4" fill="#f7768e"/>
+        <circle cx="30" cy="14" r="4" fill="#e0af68"/>
+        <circle cx="44" cy="14" r="4" fill="#9ece6a"/>
+        <text x="128" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#8b95c4">pixel_forge.ase</text>
+
+        <!-- Inner Canvas Area -->
+        <rect x="14" y="38" width="200" height="144" rx="8" fill="#0c0f1a" stroke="#242b47" stroke-width="1"/>
+
+        <!-- Crisp 5x5 Color Spill Pixel Territory Board (18px tiles, 4px gap) -->
+        <g shape-rendering="crispEdges" transform="translate(26, 48)">
+          <!-- Row 1 -->
+          <rect x="0"  y="0" width="18" height="18" rx="2" fill="#38bdae"/>
+          <rect x="22" y="0" width="18" height="18" rx="2" fill="#38bdae"/>
+          <rect x="44" y="0" width="18" height="18" rx="2" fill="#70a5fd"/>
+          <rect x="66" y="0" width="18" height="18" rx="2" fill="#232942"/>
+          <rect x="88" y="0" width="18" height="18" rx="2" fill="#bf91f3"/>
+          <!-- Row 2 -->
+          <rect x="0"  y="22" width="18" height="18" rx="2" fill="#38bdae"/>
+          <rect class="tile-pulse" x="22" y="22" width="18" height="18" rx="2" fill="#5ce1d3"/>
+          <rect x="44" y="22" width="18" height="18" rx="2" fill="#38bdae"/>
+          <rect x="66" y="22" width="18" height="18" rx="2" fill="#bf91f3"/>
+          <rect x="88" y="22" width="18" height="18" rx="2" fill="#bf91f3"/>
+          <!-- Row 3 -->
+          <rect x="0"  y="44" width="18" height="18" rx="2" fill="#232942"/>
+          <rect x="22" y="44" width="18" height="18" rx="2" fill="#38bdae"/>
+          <rect x="44" y="44" width="18" height="18" rx="2" fill="#f7768e"/>
+          <rect class="tile-pulse" x="66" y="44" width="18" height="18" rx="2" fill="#d3a8ff"/>
+          <rect x="88" y="44" width="18" height="18" rx="2" fill="#bf91f3"/>
+          <!-- Row 4 -->
+          <rect x="0"  y="66" width="18" height="18" rx="2" fill="#70a5fd"/>
+          <rect x="22" y="66" width="18" height="18" rx="2" fill="#70a5fd"/>
+          <rect x="44" y="66" width="18" height="18" rx="2" fill="#f7768e"/>
+          <rect x="66" y="66" width="18" height="18" rx="2" fill="#f7768e"/>
+          <rect x="88" y="66" width="18" height="18" rx="2" fill="#e0af68"/>
+          <!-- Row 5 -->
+          <rect x="0"  y="88" width="18" height="18" rx="2" fill="#70a5fd"/>
+          <rect x="22" y="88" width="18" height="18" rx="2" fill="#232942"/>
+          <rect x="44" y="88" width="18" height="18" rx="2" fill="#e0af68"/>
+          <rect x="66" y="88" width="18" height="18" rx="2" fill="#e0af68"/>
+          <rect x="88" y="88" width="18" height="18" rx="2" fill="#e0af68"/>
+        </g>
+
+        <!-- Mini Pixel Palette & Sword Sprite on right side of monitor -->
+        <g shape-rendering="crispEdges" transform="translate(150, 50)">
+          <text x="0" y="8" class="mono" font-size="8.5" font-weight="700" fill="#6b749e">PALETTE</text>
+          <rect x="0"  y="16" width="12" height="12" fill="#38bdae"/>
+          <rect x="16" y="16" width="12" height="12" fill="#70a5fd"/>
+          <rect x="32" y="16" width="12" height="12" fill="#bf91f3"/>
+          <rect x="0"  y="32" width="12" height="12" fill="#f7768e"/>
+          <rect x="16" y="32" width="12" height="12" fill="#e0af68"/>
+          <rect x="32" y="32" width="12" height="12" fill="#9ece6a"/>
+
+          <!-- Tiny Pixel Sword Sprite (6px pixels) wrapped cleanly so CSS float never overrides translate -->
+          <g transform="translate(4, 60)">
+            <g class="float-sword">
+              <!-- Blade tip -->
+              <rect x="30" y="0"  width="6" height="6" fill="#dbeafe"/>
+              <rect x="24" y="6"  width="6" height="6" fill="#70a5fd"/>
+              <rect x="30" y="6"  width="6" height="6" fill="#38bdae"/>
+              <rect x="18" y="12" width="6" height="6" fill="#70a5fd"/>
+              <rect x="24" y="12" width="6" height="6" fill="#38bdae"/>
+              <rect x="12" y="18" width="6" height="6" fill="#70a5fd"/>
+              <rect x="18" y="18" width="6" height="6" fill="#38bdae"/>
+              <!-- Crossguard -->
+              <rect x="6"  y="18" width="6" height="6" fill="#e0af68"/>
+              <rect x="12" y="24" width="6" height="6" fill="#e0af68"/>
+              <rect x="18" y="30" width="6" height="6" fill="#e0af68"/>
+              <!-- Hilt & Pommel -->
+              <rect x="6"  y="30" width="6" height="6" fill="#bf91f3"/>
+              <rect x="0"  y="36" width="6" height="6" fill="#f7768e"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- Bottom status inside canvas -->
+        <text x="26" y="172" class="mono" font-size="9.5" fill="#70a5fd">5×5 GRID · 60 FPS · READY</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="898" height="288" rx="16" stroke="#2a2f4a" stroke-width="1.5"/>
+</svg>

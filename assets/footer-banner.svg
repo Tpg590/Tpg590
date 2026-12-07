@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 116" width="900" height="116" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="900" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d101b"/>
+      <stop offset="50%" stop-color="#14182b"/>
+      <stop offset="100%" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="fBar" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdae"/>
+      <stop offset="50%" stop-color="#70a5fd"/>
+      <stop offset="100%" stop-color="#bf91f3"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="898" height="114" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    @keyframes tw1 { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.2; } }
+    @keyframes tw2 { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    .s1 { animation: tw1 3s ease-in-out infinite; }
+    .s2 { animation: tw2 2.4s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="900" height="116" fill="url(#fBg)"/>
+
+    <!-- Pixel Stars -->
+    <g shape-rendering="crispEdges">
+      <rect class="s1" x="62"  y="24" width="4" height="4" fill="#38bdae"/>
+      <rect class="s2" x="118" y="64" width="3" height="3" fill="#70a5fd"/>
+      <rect class="s1" x="180" y="32" width="4" height="4" fill="#bf91f3"/>
+      <rect class="s2" x="720" y="28" width="4" height="4" fill="#e0af68"/>
+      <rect class="s1" x="784" y="66" width="3" height="3" fill="#38bdae"/>
+      <rect class="s2" x="838" y="30" width="4" height="4" fill="#f7768e"/>
+    </g>
+
+    <!-- Bottom 8-bit Pixel Terrain -->
+    <g shape-rendering="crispEdges" fill="#0a0d16" opacity="0.75">
+      <rect x="0" y="102" width="900" height="14"/>
+      <rect x="40" y="94" width="44" height="8"/>
+      <rect x="130" y="96" width="32" height="6"/>
+      <rect x="260" y="94" width="52" height="8"/>
+      <rect x="590" y="94" width="48" height="8"/>
+      <rect x="740" y="96" width="36" height="6"/>
+      <rect x="820" y="92" width="40" height="10"/>
+    </g>
+
+    <!-- Quote & Footer Copy -->
+    <text x="450" y="46" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing="0.2">
+      “Craft worlds worth playing. Write code worth reading.”
+    </text>
+    <text x="450" y="75" text-anchor="middle" class="mono" font-size="12" fill="#9aa5ce">
+      <tspan fill="#38bdae">★</tspan> Star a repository to grant <tspan fill="#e0af68" font-weight="700">+10 Luck</tspan>  ·  Built by <tspan fill="#70a5fd" font-weight="700">Lê Thiện Trí (@Tpg590)</tspan>
+    </text>
+
+    <!-- Bottom Glowing Ribbon -->
+    <rect x="0" y="113" width="900" height="3" fill="url(#fBar)"/>
+  </g>
+
+  <rect x="1" y="1" width="898" height="114" rx="14" stroke="#2a2f4a" stroke-width="1.4"/>
+</svg>
